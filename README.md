@@ -105,14 +105,6 @@ Dr. N.G.P Institute of Technology (2019 – 2023)
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=STARLING1234&show_icons=true" />
-</p>
-
----
-
 ### ⚡ Fun Fact
 
 I enjoy building **real-time systems & scalable backend architectures** 🚀
